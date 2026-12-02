@@ -1,0 +1,15 @@
+# Build-only dependency: compiles the default-off taxon-name table (#40). Original: MIT.
+# Same spelling algebra as quiet_pinyin, so the same typed codes reach it.
+schema:
+  schema_id: quiet_taxonomy
+  name: Ztype 生物分类名
+  version: '1.0'
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: "' "
+  algebra:
+    __include: quiet_spelling:/algebra
+translator:
+  dictionary: quiet_taxonomy
+  prism: quiet_taxonomy
+  enable_user_dict: false

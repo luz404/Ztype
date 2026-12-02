@@ -1,0 +1,44 @@
+# Build output and local development caches
+/build/
+/.cache/
+/.bootstrap/
+**/module-cache/
+**/__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+*.app/
+*.zip
+*.dmg
+
+# Pinned public assets restored by scripts/bootstrap.sh
+/engine/lib/
+/engine/upstream/
+/engine/archives/
+/engine/share/build/
+/engine/share/cn_dicts/
+/engine/share/en_dicts/
+/engine/share/*.gram
+
+# Reproducible glossary output; keep cedict.u8.gz and editorial overrides
+/Resources/Translations/english_glosses.json
+/docs/translations/full_entries.json.gz
+/docs/translations/omitted_headwords.json
+/docs/translations/validation.json
+
+# Historical local evidence and profiles never belong in this repository
+/validation/
+/validation.txt
+/engine/verification.txt
+*.userdb/
+*.userdb.txt
+quiettype_choices.json
+preferences.json
+installation.yaml
+user.yaml
+**/sync/
+**/logs/
+.env
+.env.*
+# #59 neural rerank model weights (engine/neural-model.lock.json, fetched by engine/fetch.py)
+/engine/share/quiet_neural/lm_step.ort

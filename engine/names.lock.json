@@ -1,0 +1,41 @@
+{
+  "description": "#38 人名候选的数据来源。语料只在开发时下载到缓存，不进仓库、不随包分发；随包只有 scripts/prepare_name_tables.py 生成的姓氏频率表和两字名频率表（outputs）。",
+  "source": {
+    "repo": "wainshine/Chinese-Names-Corpus",
+    "commit": "47d4af8d816f6212787ddfc49173cac3b994b58d",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/wainshine/Chinese-Names-Corpus"
+  },
+  "files": [
+    {
+      "path": "Chinese_Names_Corpus_120W.txt",
+      "url": "https://raw.githubusercontent.com/wainshine/Chinese-Names-Corpus/47d4af8d816f6212787ddfc49173cac3b994b58d/Chinese_Names_Corpus/Chinese_Names_Corpus%EF%BC%88120W%EF%BC%89.txt",
+      "sha256": "a3893f8c1d3e9bfaa81ed81ec708f4550523e7697338a610745d90bece1f2de5",
+      "bytes": 12053225
+    }
+  ],
+  "license": {
+    "repo": "wainshine/Chinese-Names-Corpus",
+    "commit": "47d4af8d816f6212787ddfc49173cac3b994b58d",
+    "path": "licenses/Chinese-Names-Corpus-LICENSE",
+    "url": "https://raw.githubusercontent.com/wainshine/Chinese-Names-Corpus/47d4af8d816f6212787ddfc49173cac3b994b58d/LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "bytes": 11357
+  },
+  "readings": {
+    "path": "share/cn_dicts/8105.dict.yaml",
+    "note": "两字名读音取 rime-ice 8105 字表（downloads.lock.json 固定），和 Rime 自动注音一样只用权重超过该字最高读音 5% 的读音。"
+  },
+  "outputs": [
+    {
+      "path": "share/lua/quiet_names_surnames.lua",
+      "sha256": "2bf2296257e8c96b2c4048f016a5705d05fde3991b7187ae97bdee5f8654182c",
+      "bytes": 7198
+    },
+    {
+      "path": "share/lua/quiet_names_given.lua",
+      "sha256": "1d48318bea2fec07b5665d57171d7dfc8960641646ad8e4a8daed0e62df4aec4",
+      "bytes": 768947
+    }
+  ]
+}

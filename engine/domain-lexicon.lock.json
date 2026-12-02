@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "description": "#40 professional-domain dictionaries. Inputs are pinned by SHA-256 and fetched only by scripts/prepare_domain_lexicon.py --fetch into .cache/domain-lexicon/ (developer machine). The generated dictionaries are committed; outputs below are verified by engine/verify_assets.py.",
+  "version": "2026.11.02",
+  "inputs": [
+    {
+      "name": "zhwiki",
+      "path": "rime-pinyin-zhwiki-1:0.3.1.20261018-1-any.pkg.tar.zst",
+      "bytes": 35130602,
+      "sha256": "6291fc3ab22732c493ac7a43aa8276085b2be8c8de4c381e2f57288b34b4971c",
+      "member": "usr/share/rime-data/zhwiki.dict.yaml",
+      "member_sha256": "45eccc836c03d9980573ac4b5300e263b7c1028260a77abdff41b30e945d348a",
+      "release": "felixonmars/fcitx5-pinyin-zhwiki 0.3.1, zhwiki-20261018 (Arch Linux package rime-pinyin-zhwiki 1:0.3.1.20261018-1)",
+      "upstream": "https://github.com/felixonmars/fcitx5-pinyin-zhwiki/releases/tag/0.3.1",
+      "license": "Dictionary data: CC BY-SA 4.0 (Wikipedia text licence, per upstream README); converter: Unlicense",
+      "note": "The GitHub release asset zhwiki-20261018.dict.yaml times out from this network; the Arch package carries the same monthly title list. Only article titles are used; the bundled zhwiki readings are ignored.",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/extra/os/x86_64/rime-pinyin-zhwiki-1:0.3.1.20261018-1-any.pkg.tar.zst"
+        },
+        {
+          "type": "url",
+          "url": "https://mirrors.ustc.edu.cn/archlinux/extra/os/x86_64/rime-pinyin-zhwiki-1:0.3.1.20261018-1-any.pkg.tar.zst"
+        },
+        {
+          "type": "url",
+          "url": "https://archive.archlinux.org/packages/r/rime-pinyin-zhwiki/rime-pinyin-zhwiki-1:0.3.1.20261018-1-any.pkg.tar.zst"
+        }
+      ]
+    },
+    {
+      "name": "nhsa_2025",
+      "path": "nhsa-2025-catalogue-attachment1.pdf",
+      "bytes": 2338646,
+      "sha256": "82b249771d25f42b372093ab6be76192754ceb67a0b7309f5da0d5e284842dc3",
+      "release": "国家基本医疗保险、生育保险和工伤保险药品目录（2025年版）附件 1，医保发〔2025〕33号",
+      "upstream": "https://www.nhsa.gov.cn/art/2025/12/7/art_104_18970.html",
+      "license": "Official government document (Copyright Law of the PRC, art. 5: not protected); only drug names are extracted",
+      "url": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=a32f9f2f3fc046afaf08471f87456ce3.pdf"
+    },
+    {
+      "name": "thuocl_medical",
+      "path": "THUOCL_medical.txt",
+      "bytes": 308805,
+      "sha256": "a01f39f1677af0b6a620bbc68bf293e8e436f06248b74adb625cd61d9ad7bbcd",
+      "commit": "a30ce79d895d01ab5132a5c74c29703ff7efb4cc",
+      "upstream": "https://github.com/thunlp/THUOCL",
+      "license": "MIT",
+      "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_medical.txt"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "share/quiet_domain.dict.yaml",
+      "bytes": 347040,
+      "sha256": "002f59259bbcad2a61a5209eb8900d8f302d5eccf0dc2ddcf8de88a81aa97eaf"
+    },
+    {
+      "path": "share/quiet_taxonomy.dict.yaml",
+      "bytes": 1412581,
+      "sha256": "1248b1120513d17c78f03ef76f3146c4fb5fd33e6a7986268f21571ad9863cba"
+    }
+  ],
+  "summary": {
+    "words": {
+      "医药": 6521,
+      "生物学术语": 880,
+      "计算机": 740,
+      "AI": 93,
+      "新能源汽车": 118,
+      "品牌商标": 65,
+      "生物分类名": 42349
+    },
+    "entries": {
+      "quiet_domain": 8453,
+      "quiet_taxonomy": 42399
+    },
+    "already_in_rime_ice": {
+      "品牌商标": 9,
+      "医药": 1
+    },
+    "extra_bo_po_readings": 8
+  }
+}

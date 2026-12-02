@@ -1,0 +1,105 @@
+{
+  "description": "25 hand-authored held-out sentence diagnostics fixed before model comparison; exact-text matches, not general semantic accuracy. No commits or private user text.",
+  "cases": [
+    {
+      "input": "qingchongxinshuruyici",
+      "expected": "请重新输入一次"
+    },
+    {
+      "input": "nibangwojianchayixiadaima",
+      "expected": "你帮我检查一下代码"
+    },
+    {
+      "input": "zhegewenjianhaimeibaocun",
+      "expected": "这个文件还没保存"
+    },
+    {
+      "input": "woxiangjixufenxizhegewenti",
+      "expected": "我想继续分析这个问题"
+    },
+    {
+      "input": "zhengquejieguoyinggaipaizaiqianmian",
+      "expected": "正确结果应该排在前面"
+    },
+    {
+      "input": "qingbashurufachongxinqidong",
+      "expected": "请把输入法重新启动"
+    },
+    {
+      "input": "woxiwanwanzaiguolai",
+      "expected": "我洗完碗再过来"
+    },
+    {
+      "input": "woxiwanyifuzaiqu",
+      "expected": "我洗完衣服再去"
+    },
+    {
+      "input": "fanhaimeizuowan",
+      "expected": "饭还没做完"
+    },
+    {
+      "input": "womeitingqingchunishuodeshenme",
+      "expected": "我没听清楚你说的什么"
+    },
+    {
+      "input": "zhegefangfakeyishiyixia",
+      "expected": "这个方法可以试一下"
+    },
+    {
+      "input": "womingtianhuiqugongsi",
+      "expected": "我明天会去公司"
+    },
+    {
+      "input": "qingbaquerenyoujianfageiwo",
+      "expected": "请把确认邮件发给我"
+    },
+    {
+      "input": "nihaijidezhegemingzima",
+      "expected": "你还记得这个名字吗"
+    },
+    {
+      "input": "buxuyaolianwangyekeyishiyong",
+      "expected": "不需要联网也可以使用"
+    },
+    {
+      "input": "dazideshihoubuyaodaluanhouxuan",
+      "expected": "打字的时候不要打乱候选"
+    },
+    {
+      "input": "qianmianzhegecixuancuole",
+      "expected": "前面这个词选错了"
+    },
+    {
+      "input": "wogangcaiyijingxuanguoyicile",
+      "expected": "我刚才已经选过一次了"
+    },
+    {
+      "input": "ruguoyoucuowujiujixuxiugai",
+      "expected": "如果有错误就继续修改"
+    },
+    {
+      "input": "zheliyinggaishizhongxin",
+      "expected": "这里应该是中心"
+    },
+    {
+      "input": "qingdengwojifenzhong",
+      "expected": "请等我几分钟"
+    },
+    {
+      "input": "chengxuyuanzaixiechengxu",
+      "expected": "程序员在写程序"
+    },
+    {
+      "input": "xuexixiguanxuyaomanmanpeiyang",
+      "expected": "学习习惯需要慢慢培养"
+    },
+    {
+      "input": "woxiangyongbendidexiaomoxing",
+      "expected": "我想用本地的小模型"
+    },
+    {
+      "input": "shurufayaojizhuwodejiyixiguan",
+      "expected": "输入法要记住我的记忆习惯"
+    }
+  ]
+}

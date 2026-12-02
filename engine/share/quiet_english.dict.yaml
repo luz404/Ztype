@@ -1,0 +1,11 @@
+# QuietType offline English aggregate. Pinned source dictionaries retain their licenses.
+---
+name: quiet_english
+version: '0.5.0'
+sort: by_weight
+import_tables:
+  - quiet_english_terms
+  - en_dicts/en_ext
+  - en_dicts/en
+  - quiet_mixed
+...

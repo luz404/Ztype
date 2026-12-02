@@ -1,0 +1,127 @@
+{
+  "librime_version": "1.17.0",
+  "dictionary_commit": "99662ba01e3affa6a0f009174ca530b887bac3b6",
+  "files": [
+    {
+      "url": "https://github.com/rime/librime/releases/download/1.17.0/rime-33e7814-macOS-universal.tar.bz2",
+      "path": "archives/rime-33e7814-macOS-universal.tar.bz2",
+      "sha256": "11d8dc663c6ec06d5ccb6111ba664a9e7b631b703ac6acd07cffbac664021850"
+    },
+    {
+      "url": "https://github.com/rime/librime/releases/download/1.17.0/rime-deps-33e7814-macOS-universal.tar.bz2",
+      "path": "archives/rime-deps-33e7814-macOS-universal.tar.bz2",
+      "sha256": "dfe6047e87be271963d7466bd1a6e3d9e660c30e5e73e4bb94e8782c0a6ac8df"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/rime-pinyin-simp/0c6861ef7420ee780270ca6d993d18d4101049d0/pinyin_simp.dict.yaml",
+      "path": "upstream/pinyin_simp.dict.yaml",
+      "sha256": "e341598343a0f0f2035bb1aafc34a7f3bb7887deeecb3f60796262aaa2983e6b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/rime-pinyin-simp/0c6861ef7420ee780270ca6d993d18d4101049d0/pinyin_simp.schema.yaml",
+      "path": "upstream/pinyin_simp.schema.yaml",
+      "sha256": "726772190a325ae4bf236915e7d62a23fedd8cf1da8a74370a20f87196c67775"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/rime-pinyin-simp/0c6861ef7420ee780270ca6d993d18d4101049d0/LICENSE",
+      "path": "licenses/rime-pinyin-simp-LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/librime/1.17.0/src/rime_api.h",
+      "path": "include/rime_api.h",
+      "sha256": "6eb5629162c44761e7b878f1b122f464de5c8685bd3cd5ac1e8519badc6d6424"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/librime/1.17.0/LICENSE",
+      "path": "licenses/librime-LICENSE",
+      "sha256": "f67d27a6d2d586fcfed4b4c886a83747095396a39b6641e18e855086be2ec400"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/librime/1.17.0/.gitmodules",
+      "path": "upstream/librime.gitmodules",
+      "sha256": "189e0f69cf4d6377df8489c0436fedeca63aebf05435b76afee0d34806acdd12"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rime/librime/1.17.0/deps.mk",
+      "path": "upstream/librime-deps.mk",
+      "sha256": "0be2aee51761023f02040d3c8d62f1ccd19282c02eab79284ed07c697a270cbb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/cn_dicts/8105.dict.yaml",
+      "path": "share/cn_dicts/8105.dict.yaml",
+      "sha256": "1f9a42b91dea6982baee2551981780271aeffd78876662b9c9f324e56b37b120"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/cn_dicts/base.dict.yaml",
+      "path": "share/cn_dicts/base.dict.yaml",
+      "sha256": "551cad93c2e74c7325599e0d23afbf71c2d2e57df9af3f8f6fa16d87e60290a3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/cn_dicts/ext.dict.yaml",
+      "path": "share/cn_dicts/ext.dict.yaml",
+      "sha256": "d2d52bf75f7bcdd8a4afb036ab879415a7e620e529a4ecebc71780fe7ccdf648"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/LICENSE",
+      "path": "licenses/rime-ice-LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/cn_dicts/tencent.dict.yaml",
+      "path": "share/cn_dicts/tencent.dict.yaml",
+      "sha256": "3e5609a29ee8385c9de244893ead97ce48ad6dc61298c2180201b247025d4a48"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/en_dicts/en.dict.yaml",
+      "path": "share/en_dicts/en.dict.yaml",
+      "sha256": "1049164da983c1c5a933d6401df9a8e5f8a378b0c67b102e0f75f0a65226ec44"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/en_dicts/en_ext.dict.yaml",
+      "path": "share/en_dicts/en_ext.dict.yaml",
+      "sha256": "c8648c1dc1ad691c77ef29525244d42482b2e8bcabe08355baec241f563306a2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/en_dicts/cn_en.txt",
+      "path": "share/en_dicts/cn_en.txt",
+      "sha256": "e52ffc88598eb3d4db476a10064df3e8bbb6c23bc4c3969723f3dfab45ad4089"
+    },
+    {
+      "path": "share/wanxiang-lts-zh-hans.gram",
+      "sources": [
+        {
+          "type": "gh-release",
+          "repo": "luz404/Ztype",
+          "tag": "assets-wanxiang-20f968df",
+          "asset": "wanxiang-lts-zh-hans.gram"
+        },
+        {
+          "type": "url",
+          "url": "https://github.com/luz404/Ztype/releases/download/assets-wanxiang-20f968df/wanxiang-lts-zh-hans.gram"
+        },
+        {
+          "type": "url",
+          "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram"
+        }
+      ],
+      "sources_note": "Upstream replaces the LTS asset in place (2026-10-16, 2026-10-17). The first two sources are an unmodified copy of these exact bytes kept in this project's own release (GitHub CLI, then a plain HTTPS download that needs no login); upstream is a fallback and must still match the pinned SHA-256 and size.",
+      "sha256": "20f968dfe5dc461d23c355b93aa63925d6d36a5fb8f459ccd5c4dcd1cae6e6b9",
+      "bytes": 398391340,
+      "repo": "amzxyz/RIME-LMDG",
+      "release": "LTS",
+      "release_id": 268075342,
+      "asset_id": 646042693
+    }
+  ],
+  "baseline_dictionary_commit": "0c6861ef7420ee780270ca6d993d18d4101049d0",
+  "dictionary_provider": "iDvel/rime-ice (8105 + base + ext + tencent; en + en_ext + cn_en; exact upstream bytes)",
+  "archive_members": [
+    {
+      "archive": "rime-33e7814-macOS-universal.tar.bz2",
+      "member": "dist/include/rime_levers_api.h",
+      "path": "include/rime_levers_api.h",
+      "sha256": "b2ec30a89125f0fe5e91ea6cb209e8ae71e5f67fa87bc3d4a1dd3be3b5753b5a"
+    }
+  ]
+}

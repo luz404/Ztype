@@ -1,0 +1,205 @@
+{
+  "description": "50 hand-authored sentence diagnostics fixed before model comparison; intended readings, not a representative language benchmark. Ambiguous Chinese alternative wording can be legitimate.",
+  "cases": [
+    {
+      "input": "meifenxiwan",
+      "expected": "没分析完"
+    },
+    {
+      "input": "wohaimeifenxiwan",
+      "expected": "我还没分析完"
+    },
+    {
+      "input": "zhegewentihaimeifenxiwan",
+      "expected": "这个问题还没分析完"
+    },
+    {
+      "input": "woyijingfenxiwanle",
+      "expected": "我已经分析完了"
+    },
+    {
+      "input": "qingdengwofenxiwan",
+      "expected": "请等我分析完"
+    },
+    {
+      "input": "wozhuzailiwu",
+      "expected": "我住在里屋"
+    },
+    {
+      "input": "wozhuzailimian",
+      "expected": "我住在里面"
+    },
+    {
+      "input": "zhegefangjianhenganjing",
+      "expected": "这个房间很安静"
+    },
+    {
+      "input": "tageiwomaileliwu",
+      "expected": "他给我买了礼物"
+    },
+    {
+      "input": "womenyaozhongshianquan",
+      "expected": "我们要重视安全"
+    },
+    {
+      "input": "jintianxiawuyouyigehuiyi",
+      "expected": "今天下午有一个会议"
+    },
+    {
+      "input": "mingtianzaoshangjiudiankaishi",
+      "expected": "明天早上九点开始"
+    },
+    {
+      "input": "wozhengzaixiebaogao",
+      "expected": "我正在写报告"
+    },
+    {
+      "input": "zhegewentixuyaojinyibufenxi",
+      "expected": "这个问题需要进一步分析"
+    },
+    {
+      "input": "womenyijingwanchengleceshi",
+      "expected": "我们已经完成了测试"
+    },
+    {
+      "input": "qingbawenjianfageiwo",
+      "expected": "请把文件发给我"
+    },
+    {
+      "input": "zhegefangfameiyouwenti",
+      "expected": "这个方法没有问题"
+    },
+    {
+      "input": "wochifanlezaiguoqu",
+      "expected": "我吃饭了再过去"
+    },
+    {
+      "input": "woxiangheyibeireshui",
+      "expected": "我想喝一杯热水"
+    },
+    {
+      "input": "mingtianjian",
+      "expected": "明天见"
+    },
+    {
+      "input": "nihaimeishuijiaoma",
+      "expected": "你还没睡觉吗"
+    },
+    {
+      "input": "tazaixuexizhongwen",
+      "expected": "他在学习中文"
+    },
+    {
+      "input": "womenyiqiquchifanba",
+      "expected": "我们一起去吃饭吧"
+    },
+    {
+      "input": "xianzaikeyikaishile",
+      "expected": "现在可以开始了"
+    },
+    {
+      "input": "zhegejieguobutaidui",
+      "expected": "这个结果不太对"
+    },
+    {
+      "input": "qingzaishuoyibian",
+      "expected": "请再说一遍"
+    },
+    {
+      "input": "womeiyoutingqingchu",
+      "expected": "我没有听清楚"
+    },
+    {
+      "input": "woxiangzaishiyici",
+      "expected": "我想再试一次"
+    },
+    {
+      "input": "diannaochulewenti",
+      "expected": "电脑出了问题"
+    },
+    {
+      "input": "wangluolianjiebuzhengchang",
+      "expected": "网络连接不正常"
+    },
+    {
+      "input": "zhegezizenmedu",
+      "expected": "这个字怎么读"
+    },
+    {
+      "input": "qingbamenguanshang",
+      "expected": "请把门关上"
+    },
+    {
+      "input": "wodeshoujimeidianle",
+      "expected": "我的手机没电了"
+    },
+    {
+      "input": "zaidengwufenzhong",
+      "expected": "再等五分钟"
+    },
+    {
+      "input": "taqingchudeshuomingleyuanyin",
+      "expected": "他清楚地说明了原因"
+    },
+    {
+      "input": "womenxuyaoyigegenghaodefangan",
+      "expected": "我们需要一个更好的方案"
+    },
+    {
+      "input": "qingjianchayixiadaima",
+      "expected": "请检查一下代码"
+    },
+    {
+      "input": "zhegecuowuyijingxiufule",
+      "expected": "这个错误已经修复了"
+    },
+    {
+      "input": "wobuzhidaogaizenmeban",
+      "expected": "我不知道该怎么办"
+    },
+    {
+      "input": "ruguomeiwentijiukaishiba",
+      "expected": "如果没问题就开始吧"
+    },
+    {
+      "input": "taweishenmemeilai",
+      "expected": "他为什么没来"
+    },
+    {
+      "input": "zhejianshiqinghenzhongyao",
+      "expected": "这件事情很重要"
+    },
+    {
+      "input": "woxiangbazhegexiangmuzuohao",
+      "expected": "我想把这个项目做好"
+    },
+    {
+      "input": "womenganggangtaolunguozhegewenti",
+      "expected": "我们刚刚讨论过这个问题"
+    },
+    {
+      "input": "qinggaosuwojutideshijian",
+      "expected": "请告诉我具体的时间"
+    },
+    {
+      "input": "zhelidehuanjinghenhao",
+      "expected": "这里的环境很好"
+    },
+    {
+      "input": "woxianzaimeiyoushijian",
+      "expected": "我现在没有时间"
+    },
+    {
+      "input": "nengbunengbangwoyixia",
+      "expected": "能不能帮我一下"
+    },
+    {
+      "input": "xiexienidebangzhu",
+      "expected": "谢谢你的帮助"
+    },
+    {
+      "input": "woxiwangnenggoujinkuaiwancheng",
+      "expected": "我希望能够尽快完成"
+    }
+  ]
+}

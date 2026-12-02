@@ -1,0 +1,5 @@
+QuietType single-character frequency prior
+
+Derived mechanically from rime/rime-pinyin-simp commit 0c6861ef7420ee780270ca6d993d18d4101049d0 (Apache-2.0), whose header attributes the dictionary to AOSP PinyinIME. Full license: rime-pinyin-simp-LICENSE. Pinned source: engine/upstream/pinyin_simp.dict.yaml. Generator: scripts/prepare_character_frequencies.py.
+
+This is a generic prior only for one-consonant abbreviated input. It does not replace the modern vocabulary, remove candidates, or claim to estimate current conversational frequencies. Maximum frequency per character over alternate readings is normalized to 1,000,000. Characters without a positive source frequency use zero and retain native order on ties. Explicit recent selections take precedence.

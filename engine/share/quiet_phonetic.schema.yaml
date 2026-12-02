@@ -1,0 +1,13 @@
+# Build-only dependency for bounded pronunciation alternatives. Original: MIT.
+schema:
+  schema_id: quiet_phonetic
+  name: Ztype 读音回退
+  version: '1.0'
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  algebra:
+    __include: quiet_phonetic_spelling:/algebra
+translator:
+  dictionary: quiet_pinyin.phonetic
+  prism: quiet_phonetic
+  enable_user_dict: false

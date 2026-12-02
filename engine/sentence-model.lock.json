@@ -1,0 +1,67 @@
+{
+  "description": "Unmodified offline sentence collocation model and official plugin; scoring applies within the current composition only.",
+  "plugin": {
+    "name": "librime-octagram",
+    "source_commit_from_official_release": "dfcc151",
+    "source_url": "https://github.com/lotem/librime-octagram/tree/dfcc151",
+    "license": "BSD-3-Clause (repository LICENSE)",
+    "source_header_note": "The grammar_module.cc wrapper retains a GPLv3 header while the repository LICENSE is BSD-3-Clause; upstream source is linked verbatim.",
+    "release_sha256": "11d8dc663c6ec06d5ccb6111ba664a9e7b631b703ac6acd07cffbac664021850",
+    "archive_member": "dist/lib/rime-plugins/librime-octagram.dylib"
+  },
+  "model": {
+    "path": "share/wanxiang-lts-zh-hans.gram",
+    "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram",
+    "sha256": "20f968dfe5dc461d23c355b93aa63925d6d36a5fb8f459ccd5c4dcd1cae6e6b9",
+    "bytes": 398391340,
+    "repo": "amzxyz/RIME-LMDG",
+    "release": "LTS",
+    "release_id": 268075342,
+    "asset_id": 646042693,
+    "license": "CC-BY-4.0",
+    "attribution": "amzxyz and RIME-LMDG contributors",
+    "modified": false,
+    "release_published_at": "2025-12-07T07:13:21Z",
+    "asset_updated_at": "2026-10-16T03:47:56Z",
+    "metadata_source_commit": "5da3670129a82aeb0b20c3081d48c4f05ebd794b",
+    "pinned_copy": {
+      "repo": "luz404/Ztype",
+      "tag": "assets-wanxiang-20f968df",
+      "asset": "wanxiang-lts-zh-hans.gram",
+      "note": "Unmodified redistribution under CC BY 4.0 with RIME-LMDG-LICENSE and RIME-LMDG-ATTRIBUTION.txt. The upstream LTS URL above was replaced in place on 2026-10-17 and no longer serves these bytes."
+    }
+  },
+  "runtime_modules": [
+    "default",
+    "lua",
+    "octagram"
+  ],
+  "network_access_at_runtime": false,
+  "files": [
+    {
+      "path": "lib/librime-octagram.dylib",
+      "bytes": 581768,
+      "sha256": "5b2e07a8faa2ab68f551c9de2ce9c3a4925f533c1369a2cc598ee8c486f13a6c"
+    },
+    {
+      "path": "share/wanxiang-lts-zh-hans.gram",
+      "bytes": 398391340,
+      "sha256": "20f968dfe5dc461d23c355b93aa63925d6d36a5fb8f459ccd5c4dcd1cae6e6b9"
+    },
+    {
+      "path": "licenses/librime-octagram-LICENSE",
+      "bytes": 1513,
+      "sha256": "f67d27a6d2d586fcfed4b4c886a83747095396a39b6641e18e855086be2ec400"
+    },
+    {
+      "path": "licenses/RIME-LMDG-LICENSE",
+      "bytes": 18656,
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "path": "licenses/RIME-LMDG-ATTRIBUTION.txt",
+      "bytes": 512,
+      "sha256": "a96ccc76aa7146be6a242b5f11137a9fd2034b1e68dc282019ec1e5e51e89941"
+    }
+  ]
+}

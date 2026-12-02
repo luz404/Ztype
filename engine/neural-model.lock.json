@@ -1,0 +1,45 @@
+{
+  "format_version": 1,
+  "description": "#59 本地神经重排模型：msime pinyin-ime-keystroke-reranker-8M（rerank-v2），上游文件原样随包，不改字节。推理是 Ztype 自己写的（src/neural/QTNeuralModel.c，纯 C + Accelerate），不带 ONNX Runtime。lm_step.ort 不进仓库（.gitignore），由 engine/fetch.py 按下面的 URL + SHA-256 下载；model.json、vocab.json、LICENSE、NOTICE 进仓库。engine/verify_assets.py 逐个核对。",
+  "repo": "msime/pinyin-ime-keystroke-reranker-8M (Hugging Face model)",
+  "revision": "ea91fcbc94ab8d801faab250ee02d78ed0de5b77",
+  "revision_last_modified": "2026-11-04T02:07:46Z",
+  "upstream_release": "https://github.com/metasequoiaime/chinese-ime-lm/releases/tag/rerank-v2 (same bytes, files prefixed rerank-6x256.)",
+  "license": "Apache-2.0 (licenses/msime-keystroke-reranker-LICENSE; NOTICE with corpus attribution in licenses/msime-keystroke-reranker-NOTICE)",
+  "attribution": "Trained on the Chinese portion of C4 (ODC-BY), FineWeb-2 cmn_Hani (ODC-BY), LCCC (MIT) and synthetic one-sided chat messages written by DeepSeek deepseek-v4-pro (DeepSeek Terms of Use). The same sentence is kept verbatim in share/quiet_neural/model.json and in the ONNX graph metadata of lm_step.ort; both are redistributed unmodified.",
+  "share_alike": false,
+  "modified": false,
+  "network_access_at_runtime": false,
+  "files": [
+    {
+      "path": "share/quiet_neural/lm_step.ort",
+      "url": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/resolve/ea91fcbc94ab8d801faab250ee02d78ed0de5b77/lm_step.ort",
+      "bytes": 8220336,
+      "sha256": "e036febfb8f7bdf941f1637be127ff539ea95b937a4c2a27f4c6ab897138fc6c"
+    },
+    {
+      "path": "share/quiet_neural/model.json",
+      "url": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/resolve/ea91fcbc94ab8d801faab250ee02d78ed0de5b77/model.json",
+      "bytes": 951,
+      "sha256": "33e2b903a0d576730488864a007e67d518d8c7123572e6f4f77a80487fb5eda5"
+    },
+    {
+      "path": "share/quiet_neural/vocab.json",
+      "url": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/resolve/ea91fcbc94ab8d801faab250ee02d78ed0de5b77/vocab.json",
+      "bytes": 85613,
+      "sha256": "d7fb2e70de9f0c2c65b822a8fbf604655bfef6d0dcd8f1975d73f1cd5ea7f038"
+    },
+    {
+      "path": "licenses/msime-keystroke-reranker-LICENSE",
+      "url": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/resolve/ea91fcbc94ab8d801faab250ee02d78ed0de5b77/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/msime-keystroke-reranker-NOTICE",
+      "url": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/resolve/ea91fcbc94ab8d801faab250ee02d78ed0de5b77/NOTICE",
+      "bytes": 2302,
+      "sha256": "e120d424d4d7d8cc006c7adcd02a748e83a07cdae8f35f31fefd431e56168d1e"
+    }
+  ]
+}

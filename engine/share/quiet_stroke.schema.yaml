@@ -1,0 +1,18 @@
+# Build-only dependency: compiles the u-mode five-stroke table (#43). Original: MIT.
+# h 横 s 竖 p 撇 n 点/捺 z 折; the u-mode Lua maps a typed d (点) to n before the query.
+schema:
+  schema_id: quiet_stroke
+  name: Ztype 笔画
+  version: '1.0'
+engine:
+  processors: [speller, selector, navigator, express_editor]
+  segmentors: [abc_segmentor, fallback_segmentor]
+  translators: [table_translator]
+speller:
+  alphabet: hspnz
+  delimiter: " '"
+translator:
+  dictionary: quiet_stroke
+  enable_sentence: false
+  enable_completion: true
+  enable_user_dict: false

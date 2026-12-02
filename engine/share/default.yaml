@@ -1,0 +1,17 @@
+# QuietType default settings. Local-only, no global hotkeys or sync jobs.
+config_version: '1.0'
+schema_list:
+  - schema: quiet_pinyin
+menu:
+  page_size: 9
+switcher:
+  caption: Ztype
+  hotkeys: []
+ascii_composer:
+  good_old_caps_lock: true
+  switch_key:
+    Shift_L: noop
+    Shift_R: noop
+    Control_L: noop
+    Control_R: noop
+    Caps_Lock: clear

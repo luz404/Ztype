@@ -1,0 +1,79 @@
+{
+  "format_version": 1,
+  "lookup": "exact candidate Unicode text -> English gloss string",
+  "source": {
+    "name": "CC-CEDICT",
+    "publisher": "MDBG",
+    "page": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+    "download_url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "format": "https://cc-cedict.org/wiki/syntax_v2",
+    "snapshot_metadata": {
+      "version": "1",
+      "subversion": "0",
+      "format": "ts",
+      "charset": "UTF-8",
+      "entries": "125264",
+      "publisher": "MDBG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2026-10-13T08:59:07Z",
+      "time": "1791881947"
+    },
+    "sha256": "dace310e1279fb51666bb8fc743131f9f12b8e6bdb11a36f58087bdf9f1f49df",
+    "archive": "docs/translations/cedict.u8.gz",
+    "original_header": [
+      "# CC-CEDICT",
+      "# Community maintained free Chinese-English dictionary.",
+      "# ",
+      "# Published by MDBG",
+      "# ",
+      "# License:",
+      "# Creative Commons Attribution-ShareAlike 4.0 International License",
+      "# https://creativecommons.org/licenses/by-sa/4.0/",
+      "# ",
+      "# Referenced works:",
+      "# CEDICT - Copyright (C) 1997, 1998 Paul Andrew Denisowski",
+      "# ",
+      "# CC-CEDICT can be downloaded from:",
+      "# https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "# ",
+      "# Additions and corrections can be sent through:",
+      "# https://cc-cedict.org/editor/editor.php",
+      "# ",
+      "# For more information about CC-CEDICT see:",
+      "# https://cc-cedict.org/wiki/",
+      "# ",
+      "#! version=1",
+      "#! subversion=0",
+      "#! format=ts",
+      "#! charset=UTF-8",
+      "#! entries=125264",
+      "#! publisher=MDBG",
+      "#! license=https://creativecommons.org/licenses/by-sa/4.0/",
+      "#! date=2026-10-13T08:59:07Z",
+      "#! time=1791881947"
+    ]
+  },
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "CC-CEDICT contributors; published by MDBG; derived from CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski",
+  "adaptation": "QuietType: exact traditional/simplified headword indexing, reading-aware deduplication, removal of pronunciation/classifier/cross-reference-only metadata, up to three synonyms per sense and three senses with preserved qualifiers, explicit polyphone labels, separately authored editorial overrides.",
+  "editorial_overrides": {
+    "path": "editorial_overrides.json",
+    "sha256": "d01e1cb30e30e3a60b7ef2a2105514e9c592e3a434f8108880ffbce841517448",
+    "license": "CC-BY-SA-4.0"
+  },
+  "compiled": {
+    "path": "english_glosses.json",
+    "sha256": "391325a5b0bd1d808059ab33f802c1fb6924c45585c6a1b14b363e161a3de5e1",
+    "entries": 187334,
+    "bytes": 10058378
+  },
+  "limits": [
+    "Lexical meanings, not context-sensitive translation.",
+    "At most three meanings shown; an ellipsis indicates additional meanings.",
+    "Multiple readings can share the same characters; reading labels show alternatives without guessing the intended reading.",
+    "Unknown words, unlisted whole sentences, and metadata-only entries have no annotation.",
+    "No pinyin-only lookup, network translation, or per-character concatenation.",
+    "CC-CEDICT may contain omissions or errors; the compiler does not independently verify every entry."
+  ]
+}

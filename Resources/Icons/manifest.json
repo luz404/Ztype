@@ -1,0 +1,50 @@
+{
+  "design": "Literal &_ only. One native input-source icon; mode state appears in its click menu.",
+  "logical_size_pt": [
+    24,
+    18
+  ],
+  "tiff_pixel_representations": [
+    [
+      24,
+      18
+    ],
+    [
+      48,
+      36
+    ]
+  ],
+  "source": "Native CoreText outline rendering of &_ in macOS Menlo-Bold; no font file embedded.",
+  "generator": "scripts/generate_icons.m",
+  "generator_sha256": "5a72582e02dca4fc09691babfb2e4a5012c09dba17503a0e4f8982a4fdae03bb",
+  "files": [
+    {
+      "file": "QuietTypeTemplate.svg",
+      "sha256": "bc4e81fae49bc72d2fcf579a08a6e9df61e79f6b00e3c20c07eb0c83d2ece1d3"
+    },
+    {
+      "file": "QuietTypeTemplate.pdf",
+      "sha256": "1a89e9bd97bd87dece812b03483048d356735962ea1c0b50575d0ced2a32d8c2"
+    },
+    {
+      "file": "QuietTypeTemplate.tiff",
+      "sha256": "5c82aaf18016133c62ef415b78ae6997044862f50a419174455beb9564e48cb2"
+    },
+    {
+      "file": "QuietTypeTemplate.png",
+      "sha256": "32b68db5295bb537c67381ebb36d765e2e979fc1765197c275c45dfbb8778ee2"
+    },
+    {
+      "file": "QuietTypeTemplate@2x.png",
+      "sha256": "389d41c313c0e86088825edbd35388c9ba273c091af7739e34f315ef59b707bc"
+    },
+    {
+      "file": "QuietTypeApp.icns",
+      "sha256": "c2abe11bc2265b0ea0d6db5e3492ab83b394d5a5849725d6497ff526cd030567"
+    },
+    {
+      "file": "preview.png",
+      "sha256": "728c16f55daf0b698ff8154da4f2eed3daecf77a2ca2375dbc428e22f0275eb5"
+    }
+  ]
+}

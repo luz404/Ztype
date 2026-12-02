@@ -1,0 +1,187 @@
+{
+  "format_version": 1,
+  "description": "#43 u 模式（部件拼音拆字、五笔画）和读音注释的数据来源。Inputs are pinned by commit + SHA-256 and fetched only by scripts/generate_u_mode_resources.py --fetch into .cache/u-mode/ (developer machine; raw.githubusercontent.com first, jsDelivr mirror second). The generated dictionaries / Lua table are committed; outputs below are verified by engine/verify_assets.py.",
+  "version": "2026.11.05",
+  "inputs": [
+    {
+      "name": "radical_pinyin",
+      "path": "radical_pinyin.dict.yaml",
+      "bytes": 2167717,
+      "sha256": "298bb907aff1d17fdc34e097f35dcfd3547e8a28d2640fa2c87340ce7e2ce058",
+      "upstream": "https://github.com/mirtlecn/rime-radical-pinyin/tree/87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "commit": "87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "license": "GPL-3.0 (repository LICENSE); upstream credits kfcd/chaizi CC BY 3.0, CHISE IDS GPLv2+, yi-bai/ids MIT",
+      "release": "rime-radical-pinyin 2026.06.18",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/mirtlecn/rime-radical-pinyin/87e73d7182916f3db9dbc0b6a4d18a78a775b298/radical_pinyin.dict.yaml"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/mirtlecn/rime-radical-pinyin@87e73d7182916f3db9dbc0b6a4d18a78a775b298/radical_pinyin.dict.yaml"
+        }
+      ]
+    },
+    {
+      "name": "radical_pinyin_license",
+      "path": "rime-radical-pinyin-LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "upstream": "https://github.com/mirtlecn/rime-radical-pinyin/tree/87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "commit": "87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "license": "GPL-3.0 text",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/mirtlecn/rime-radical-pinyin/87e73d7182916f3db9dbc0b6a4d18a78a775b298/LICENSE"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/mirtlecn/rime-radical-pinyin@87e73d7182916f3db9dbc0b6a4d18a78a775b298/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "stroke",
+      "path": "stroke.dict.yaml",
+      "bytes": 3396330,
+      "sha256": "b3e93dce89c185f45c3d6e189b86b3a8626913352cc85e1094c786579a665791",
+      "upstream": "https://github.com/rime/rime-stroke/tree/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "commit": "1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "license": "LGPL-3.0 (repository LICENSE, AUTHORS)",
+      "release": "rime-stroke 2.0",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/rime/rime-stroke/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/stroke.dict.yaml"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/rime/rime-stroke@1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/stroke.dict.yaml"
+        }
+      ]
+    },
+    {
+      "name": "stroke_license",
+      "path": "rime-stroke-LICENSE",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+      "upstream": "https://github.com/rime/rime-stroke/tree/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "commit": "1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "license": "LGPL-3.0 text",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/rime/rime-stroke/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/LICENSE"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/rime/rime-stroke@1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "stroke_authors",
+      "path": "rime-stroke-AUTHORS",
+      "bytes": 273,
+      "sha256": "f0cbba217e049471ccb40751b7d2e1c98144bb2ad4ec15b9f5af057121ec99d6",
+      "upstream": "https://github.com/rime/rime-stroke/tree/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "commit": "1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "license": "authors / licensing statement",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/rime/rime-stroke/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/AUTHORS"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/rime/rime-stroke@1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48/AUTHORS"
+        }
+      ]
+    },
+    {
+      "name": "pinyin_data",
+      "path": "pinyin-data-pinyin.txt",
+      "bytes": 985559,
+      "sha256": "2342a6f98c85dbc3c8d26aef31744876a36326c6466e51e9a0f16898c36c2011",
+      "upstream": "https://github.com/mozillazg/pinyin-data/tree/fe29ad32bdf352b31a02b9936e537f575432e9a6",
+      "commit": "fe29ad32bdf352b31a02b9936e537f575432e9a6",
+      "license": "MIT; merged from Unihan kHanyuPinyin/kXHC1983/kMandarin/kTGHZ2013 (Unicode License v3), zdic.txt not included",
+      "release": "pinyin-data 0.16.0 merged pinyin.txt",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/mozillazg/pinyin-data/fe29ad32bdf352b31a02b9936e537f575432e9a6/pinyin.txt"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/mozillazg/pinyin-data@fe29ad32bdf352b31a02b9936e537f575432e9a6/pinyin.txt"
+        }
+      ]
+    },
+    {
+      "name": "pinyin_data_license",
+      "path": "pinyin-data-LICENSE",
+      "bytes": 1076,
+      "sha256": "9c048697be2502a16e8bcb282d5d465a07295b2def0ffb05a269c5d39dbe1586",
+      "upstream": "https://github.com/mozillazg/pinyin-data/tree/fe29ad32bdf352b31a02b9936e537f575432e9a6",
+      "commit": "fe29ad32bdf352b31a02b9936e537f575432e9a6",
+      "license": "MIT text",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/mozillazg/pinyin-data/fe29ad32bdf352b31a02b9936e537f575432e9a6/LICENSE"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/mozillazg/pinyin-data@fe29ad32bdf352b31a02b9936e537f575432e9a6/LICENSE"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "share/quiet_radical.dict.yaml",
+      "bytes": 781743,
+      "sha256": "8a7bc09670303dea82970eca97b43772d2774a2e8c6fa564cd78618002442985"
+    },
+    {
+      "path": "share/quiet_stroke.dict.yaml",
+      "bytes": 1043885,
+      "sha256": "5777c70d41fe0d07d77025f7bf7fdd117fae38025949235b67844005e1a5c879"
+    },
+    {
+      "path": "share/lua/quiet_char_pinyin.lua",
+      "bytes": 429760,
+      "sha256": "e692129c506c635abf85a1fd44767215f25cdf6e4a7c2c2a3886c5b9126a8871"
+    },
+    {
+      "path": "licenses/rime-radical-pinyin-LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "licenses/rime-stroke-LICENSE",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "licenses/rime-stroke-AUTHORS",
+      "bytes": 273,
+      "sha256": "f0cbba217e049471ccb40751b7d2e1c98144bb2ad4ec15b9f5af057121ec99d6"
+    },
+    {
+      "path": "licenses/pinyin-data-LICENSE",
+      "bytes": 1076,
+      "sha256": "9c048697be2502a16e8bcb282d5d465a07295b2def0ffb05a269c5d39dbe1586"
+    }
+  ],
+  "summary": {
+    "radical_entries": 47455,
+    "radical_characters": 27343,
+    "stroke_entries": 47090,
+    "stroke_characters": 27584,
+    "readings": 26712
+  }
+}

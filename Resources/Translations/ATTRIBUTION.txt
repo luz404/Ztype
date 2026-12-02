@@ -1,0 +1,37 @@
+QuietType Offline English Glosses
+
+Dictionary data: CC-CEDICT, maintained by the CC-CEDICT community and
+published by MDBG. Based on CEDICT, Copyright (C) 1997, 1998 Paul Andrew
+Denisowski. CC-CEDICT contributors retain their respective rights.
+
+Source: https://www.mdbg.net/chinese/dictionary?page=cedict
+Project: https://cc-cedict.org/wiki/
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
+
+The included compiled dictionary is an adaptation distributed under the
+same CC BY-SA 4.0 license. QuietType's changes: exact traditional and
+simplified headword indexing, reading-aware deduplication, omission of
+classifier/pronunciation/reference-only metadata, compact selections of
+up to three senses with up to three synonyms per sense, retention of
+context qualifiers, explicit labels for alternative readings, and the
+separately documented editorial additions in editorial_overrides.json.
+
+The editorial additions are original wording prepared for QuietType and
+are also distributed under CC BY-SA 4.0. They are not represented as
+unmodified CC-CEDICT definitions. All contributions to this adapted data
+are made available under the same license. The source snapshot, full
+entries, generation script and validation report are included in the
+source project under docs/translations/ and scripts/prepare_glossary.py.
+The generation script itself is MIT-licensed; the dictionary data is not.
+
+Use source_manifest.json for the precise source version, download URL,
+SHA-256 checksums, data counts, transformations and documented limits.
+No endorsement by MDBG, CC-CEDICT, or Creative Commons is implied.
+
+The source data and adaptation are supplied as-is without a warranty of
+accuracy. These are lexical glosses and do not select a meaning from
+the surrounding sentence. An ellipsis indicates omitted alternatives.
+Unknown complete phrases receive no annotation and are not translated
+by joining the meanings of separate words or characters.

@@ -1,0 +1,43 @@
+QuietType includes 8105, base, ext and tencent Chinese dictionaries, and en,
+en_ext and cn_en English/mixed tables from Rime Ice.
+Upstream: https://github.com/iDvel/rime-ice
+Authors: iDvel and Rime Ice contributors; original dictionary headers retained.
+Pinned commit: 99662ba01e3affa6a0f009174ca530b887bac3b6
+Repository license: GNU General Public License version 3 (rime-ice-LICENSE).
+Upstream credits: rime-ice-CREDITS.md. Tencent word-vector source is identified
+upstream as Tencent AI Lab, CC BY 3.0, with later Rime Ice maintenance.
+Tencent source: https://ai.tencent.com/ailab/nlp/zh/download.html
+Underlying source license: https://creativecommons.org/licenses/by/3.0/
+
+The upstream source files are copied without modification and shipped beside
+compiled data, with locked SHA-256 digests. quiet_mixed.dict.yaml and
+lua/quiet_english_words.lua are generated derivatives of these GPL-3.0 data:
+ASCII lookup codes are lowercased, duplicates removed, and English entries
+indexed for bounded local spelling correction. Reproduce with:
+  python3 scripts/generate_english_resources.py
+
+#42 Emoji candidates: lua/quiet_emoji_data.lua (table "system") is a generated
+derivative of Rime Ice opencc/emoji.txt at the same pinned commit (SHA-256 and
+mirrors in engine/emoji.lock.json; the source file itself is not shipped). Only
+words of two or more Han characters are kept, each emoji is rewritten in its
+fully-qualified form and tagged with its Unicode Emoji version (from Unicode
+emoji-test.txt 17.0, Unicode License v3, Unicode-3.0-LICENSE.txt) so newer emoji
+can be skipped on older macOS. This derived table is GPL-3.0 like its source.
+Reproduce with:
+  python3 scripts/generate_emoji_resources.py
+The "wechat" table in the same file comes from Ztype's own text-code list
+scripts/emoji_tables/wechat_emoji.tsv (MIT); it contains no images.
+
+lua/quiet_syllable_completion.lua (#67) is derived from cn_dicts/8105.dict.yaml:
+the single-character frequencies are summed per reading and only the resulting
+syllable ranking (which full syllables are most common after an incomplete one,
+with their relative weight) is kept; it contains no characters or words. This
+derived table is GPL-3.0 like its source. Reproduce with:
+  python3 scripts/generate_syllable_completion.py
+
+The dictionaries' license is separate from QuietType's original MIT code and
+original aggregate/overlay configuration. quiet_pinyin.schema.yaml is adapted
+under Apache-2.0. Do not relabel upstream or derived dictionaries as MIT.
+QuietType uses its own schema, original local Lua ranking/correction code,
+local user dictionary and UI. It does not ship Rime Ice Lua modules, network
+updater or client settings. No WeType binary or private lexicon is included.

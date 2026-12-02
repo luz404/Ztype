@@ -1,0 +1,300 @@
+{
+  "description": "Hand-authored diagnostic acceptance set, cold profile, no prior text context. Not a representative accuracy estimate or a WeType comparison. No candidate commits/learning occur.",
+  "cases": [
+    {
+      "group": "common",
+      "input": "nihao",
+      "expected": "你好"
+    },
+    {
+      "group": "common",
+      "input": "zhongguo",
+      "expected": "中国"
+    },
+    {
+      "group": "common",
+      "input": "shurufa",
+      "expected": "输入法"
+    },
+    {
+      "group": "common",
+      "input": "houxuan",
+      "expected": "候选"
+    },
+    {
+      "group": "common",
+      "input": "houxuanci",
+      "expected": "候选词"
+    },
+    {
+      "group": "common",
+      "input": "pinyin",
+      "expected": "拼音"
+    },
+    {
+      "group": "common",
+      "input": "fanyi",
+      "expected": "翻译"
+    },
+    {
+      "group": "common",
+      "input": "yingwen",
+      "expected": "英文"
+    },
+    {
+      "group": "common",
+      "input": "kaifa",
+      "expected": "开发"
+    },
+    {
+      "group": "common",
+      "input": "kaifazhe",
+      "expected": "开发者"
+    },
+    {
+      "group": "common",
+      "input": "yuanma",
+      "expected": "源码"
+    },
+    {
+      "group": "common",
+      "input": "kaiyuan",
+      "expected": "开源"
+    },
+    {
+      "group": "common",
+      "input": "wenjian",
+      "expected": "文件"
+    },
+    {
+      "group": "common",
+      "input": "shujuku",
+      "expected": "数据库"
+    },
+    {
+      "group": "common",
+      "input": "shouji",
+      "expected": "手机"
+    },
+    {
+      "group": "common",
+      "input": "diannao",
+      "expected": "电脑"
+    },
+    {
+      "group": "modern",
+      "input": "weixin",
+      "expected": "微信"
+    },
+    {
+      "group": "modern",
+      "input": "weibo",
+      "expected": "微博"
+    },
+    {
+      "group": "modern",
+      "input": "meituan",
+      "expected": "美团"
+    },
+    {
+      "group": "modern",
+      "input": "zhifubao",
+      "expected": "支付宝"
+    },
+    {
+      "group": "modern",
+      "input": "douyin",
+      "expected": "抖音"
+    },
+    {
+      "group": "modern",
+      "input": "xiaohongshu",
+      "expected": "小红书"
+    },
+    {
+      "group": "modern",
+      "input": "dazhongdianping",
+      "expected": "大众点评"
+    },
+    {
+      "group": "modern",
+      "input": "didi",
+      "expected": "滴滴"
+    },
+    {
+      "group": "modern",
+      "input": "dagongren",
+      "expected": "打工人"
+    },
+    {
+      "group": "modern",
+      "input": "zimeiti",
+      "expected": "自媒体"
+    },
+    {
+      "group": "modern",
+      "input": "dashuju",
+      "expected": "大数据"
+    },
+    {
+      "group": "modern",
+      "input": "yunjisuan",
+      "expected": "云计算"
+    },
+    {
+      "group": "modern",
+      "input": "kuapingtai",
+      "expected": "跨平台"
+    },
+    {
+      "group": "modern",
+      "input": "shenjingwangluo",
+      "expected": "神经网络"
+    },
+    {
+      "group": "modern",
+      "input": "shenduxuexi",
+      "expected": "深度学习"
+    },
+    {
+      "group": "modern",
+      "input": "damoxing",
+      "expected": "大模型"
+    },
+    {
+      "group": "modern",
+      "input": "shengchengshirengongzhineng",
+      "expected": "生成式人工智能"
+    },
+    {
+      "group": "project",
+      "input": "fupan",
+      "expected": "复盘"
+    },
+    {
+      "group": "project",
+      "input": "xiangmufupan",
+      "expected": "项目复盘"
+    },
+    {
+      "group": "project",
+      "input": "huiyifupan",
+      "expected": "会议复盘"
+    },
+    {
+      "group": "project",
+      "input": "lixian",
+      "expected": "离线"
+    },
+    {
+      "group": "project",
+      "input": "bendi",
+      "expected": "本地"
+    },
+    {
+      "group": "project",
+      "input": "yinsi",
+      "expected": "隐私"
+    },
+    {
+      "group": "project",
+      "input": "yonghuciku",
+      "expected": "用户词库"
+    },
+    {
+      "group": "project",
+      "input": "ziranyuyan",
+      "expected": "自然语言"
+    },
+    {
+      "group": "project",
+      "input": "yuyanmoxing",
+      "expected": "语言模型"
+    },
+    {
+      "group": "project",
+      "input": "shangxiawen",
+      "expected": "上下文"
+    },
+    {
+      "group": "project",
+      "input": "lianxiang",
+      "expected": "联想"
+    },
+    {
+      "group": "project",
+      "input": "cipin",
+      "expected": "词频"
+    },
+    {
+      "group": "project",
+      "input": "lianci",
+      "expected": "连词"
+    },
+    {
+      "group": "project",
+      "input": "quanpin",
+      "expected": "全拼"
+    },
+    {
+      "group": "project",
+      "input": "shuangpin",
+      "expected": "双拼"
+    },
+    {
+      "group": "sentence",
+      "input": "woxianzaiyongweixin",
+      "expected": "我现在用微信"
+    },
+    {
+      "group": "sentence",
+      "input": "woxiangzuoyigeshurufa",
+      "expected": "我想做一个输入法"
+    },
+    {
+      "group": "sentence",
+      "input": "zaihouxuancihoumianxianshiyingwen",
+      "expected": "在候选词后面显示英文"
+    },
+    {
+      "group": "sentence",
+      "input": "jintianxiawukaihui",
+      "expected": "今天下午开会"
+    },
+    {
+      "group": "sentence",
+      "input": "qingbangwofanyiyixia",
+      "expected": "请帮我翻译一下"
+    },
+    {
+      "group": "sentence",
+      "input": "wozhengzaixiedaima",
+      "expected": "我正在写代码"
+    },
+    {
+      "group": "sentence",
+      "input": "mingtianzaishuo",
+      "expected": "明天再说"
+    },
+    {
+      "group": "sentence",
+      "input": "zhegehouxuancibudui",
+      "expected": "这个候选词不对"
+    },
+    {
+      "group": "sentence",
+      "input": "wozhuzailiwu",
+      "expected": "我住在里屋"
+    },
+    {
+      "group": "sentence",
+      "input": "womingtianqushanghai",
+      "expected": "我明天去上海"
+    },
+    {
+      "group": "sentence",
+      "input": "nihaowoshichengxuyuan",
+      "expected": "你好我是程序员"
+    }
+  ]
+}

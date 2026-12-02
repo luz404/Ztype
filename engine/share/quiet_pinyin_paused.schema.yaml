@@ -1,0 +1,11 @@
+# Internal learning-pause mode; never list as another input method in settings.
+# Derive the current main schema so local tools, spelling, rules and UI agree.
+schema:
+  schema_id: quiet_pinyin_paused
+  name: Ztype
+  version: '1.0'
+__include: quiet_pinyin.schema:/
+__patch:
+  schema/schema_id: quiet_pinyin_paused
+  schema/name: Ztype
+  translator/enable_user_dict: false

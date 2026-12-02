@@ -1,0 +1,244 @@
+# Adapted from rime/rime-pinyin-simp under Apache-2.0 (see bundled license).
+# QuietType changes: local-only simplified schema, no stroke reverse lookup,
+# no external presets, 9-candidate pages, explicit local learning settings.
+schema:
+  schema_id: quiet_pinyin
+  name: Ztype
+  version: '1.4'
+  dependencies: [quiet_english, quiet_phonetic, quiet_taxonomy, quiet_radical, quiet_stroke]
+  description: 本地简体拼音，按需候选，本地学习。
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [中, 英]
+  - name: full_shape
+    reset: 0
+    states: [半角, 全角]
+  - name: ascii_punct
+    reset: 0
+    states: [中文标点, 英文标点]
+engine:
+  processors:
+    # #59: records when each key arrives (for the neural rerank time budget); never handles keys.
+    - lua_processor@*quiet_neural_clock
+    - lua_processor@*quiet_tools_processor
+    # #65: after-commit word association; never consumes keys, only watches commits.
+    - lua_processor@*quiet_association
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - lua_segmentor@*quiet_custom_segmentor
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - lua_translator@*quiet_local_tools
+    # #43: u + component pinyin (ututu 垚) or strokes (uhspn 木); see lua/quiet_u_lookup.lua.
+    - lua_translator@*quiet_u_lookup
+    - punct_translator
+    - lua_translator@*quiet_main
+    - lua_translator@*quiet_phonetic
+    # #40: default-off taxon names; queried only when option quiet_taxonomy is on.
+    - lua_translator@*quiet_taxonomy
+    - table_translator@quiet_english
+    - lua_translator@*quiet_english_correct
+  filters:
+    - lua_filter@*quiet_phonetic_merge
+    # #38: person-name candidates (surname + two-character given name).
+    - lua_filter@*quiet_names
+    - uniquifier
+    # #59: local neural rerank among whole-input sentences (host property quiet_neural=on).
+    # Before quiet_rank so recent choices, core zone, #57 corrections and pin rules still win.
+    - lua_filter@*quiet_neural
+    # #76: the user's own word order (from #65's learned pairs) lifts a whole sentence (host property quiet_word_order=on).
+    # Before quiet_rank so recent choices, #48, #57 and pin/hide rules still win.
+    - lua_filter@*quiet_word_order
+    # #62: exact candidates before keyboard-typo corrections on the first page.
+    # Before quiet_rank so recent choices, #48, #57 and pin/hide rules still win.
+    - lua_filter@*quiet_correction_guard
+    - lua_filter@*quiet_rank
+    # #45: the user's frequent English words at position 2 for a typed prefix.
+    - lua_filter@*quiet_english_learned
+    # #48: top-4 core zone; learned words need 3 picks to enter it. Before
+    # quiet_rules so explicit pin/hide rules still win.
+    - lua_filter@*quiet_core_zone
+    # #57: a remembered keyboard/pronunciation correction goes first for the
+    # same typo. After the core zone, before explicit pin/hide rules.
+    - lua_filter@*quiet_learned_correction
+    # #68 first candidate covers the whole input; #64 per-source quotas on the
+    # first page. Before quiet_rules so explicit pin/hide rules still win.
+    - lua_filter@*quiet_screen
+    - lua_filter@*quiet_rules
+    # #42: Emoji / WeChat code fixed at position 2 for a whole-input word of
+    # two or more characters; host property quiet_emoji_mode (off by default).
+    - lua_filter@*quiet_emoji
+    # #44: last, so it sees the final candidates; it only adds a host-only
+    # correction marker to the comment (never shown as text).
+    - lua_filter@*quiet_correction_hint
+    # #71: host-only source marker on each candidate, only when the hidden debug
+    # switch sets property quiet_debug=on (tags_match skips it otherwise).
+    - lua_filter@*quiet_debug
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  # The first delimiter is shown between syllables (chuang'qian), as WeChat does.
+  delimiter: "' "
+  algebra:
+    __include: quiet_spelling:/algebra
+
+translator:
+  # All learned entries must pass the main translator's dynamic learning gate.
+  # A positive limit permits native overlong-phrase UpdateElements to bypass it.
+  max_word_length: 0
+  initial_quality: 1.2
+  dictionary: quiet_lexicon
+  # #86 local supplement table: loaded only when the user data directory has
+  # quiet_local.dict.yaml (generated on this machine, never shipped). Absent = no-op.
+  packs:
+    - quiet_local
+  prism: quiet_pinyin
+  user_dict: quiet_pinyin
+  enable_user_dict: true
+  # Score the current composition; do not reuse stale editor commit history.
+  contextual_suggestions: false
+  max_homophones: 8
+  # Bounded whole-sentence alternatives remain selectable and learnable.
+  max_sentences: 4
+  sentence_cutoff_threshold: 0.5
+  enable_correction: false
+  enable_sentence: true
+  enable_completion: true
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([jqxy])v/$1u/
+menu:
+  page_size: 9
+key_binder:
+  bindings: []
+punctuator:
+  half_shape:
+    ',': {commit: '，'}
+    '.': {commit: '。'}
+    '?': {commit: '？'}
+    '!': {commit: '！'}
+    ':': {commit: '：'}
+    ';': {commit: '；'}
+    '(': '（'
+    ')': '）'
+    '[': '【'
+    ']': '】'
+    '<': '《'
+    '>': '》'
+    '/': '/'
+    '-': '-'
+    '_': '——'
+    '~': '～'
+    '\': '、'
+    '"': {pair: ['“', '”']}
+    "'": {pair: ['‘', '’']}
+recognizer:
+  patterns:
+    uppercase: '[A-Z][-_+\.0-9A-Za-z]*$'
+    email: '^[A-Za-z][-_.0-9A-Za-z]*@.*$'
+    url: '^(www[.]|https?://|ftp://|mailto:).*$'
+
+quiet_english:
+  dictionary: quiet_english
+  enable_sentence: false
+  enable_completion: true
+  enable_user_dict: false
+  initial_quality: 1.1
+  comment_format:
+    - xform/.*//
+
+# This static alias has the same native syllable IDs and language prefix as
+# the main translator. Only the main translator learns committed candidates.
+quiet_phonetic:
+  dictionary: quiet_pinyin.phonetic
+  prism: quiet_phonetic
+  enable_user_dict: false
+  initial_quality: 1.0
+  enable_completion: false
+  enable_word_completion: false
+  enable_correction: false
+  contextual_suggestions: false
+  max_sentences: 1
+  spelling_hints: 64
+  always_show_comments: true
+
+# #40 生物分类名: separate table, no learning, no sentences. See lua/quiet_taxonomy.lua.
+quiet_taxonomy:
+  dictionary: quiet_taxonomy
+  prism: quiet_taxonomy
+  enable_user_dict: false
+  enable_sentence: false
+  enable_completion: false
+  enable_word_completion: false
+  enable_correction: false
+  contextual_suggestions: false
+  initial_quality: 0
+
+# #48 金刚区: the same dictionary without the user dictionary, queried only by
+# lua/quiet_core_zone.lua to see the static (learning-free) first page.
+quiet_static:
+  dictionary: quiet_lexicon
+  prism: quiet_pinyin
+  enable_user_dict: false
+  initial_quality: 1.2
+  contextual_suggestions: false
+  max_homophones: 8
+  max_sentences: 4
+  sentence_cutoff_threshold: 0.5
+  enable_correction: false
+  enable_sentence: true
+  enable_completion: true
+
+# Queried only by a temporary Lua-owned reader, disconnected before any yield.
+# Complete native user entries are moved into a non-writing Phrase language
+# owner; the original quiet_phonetic alias above remains non-writing.
+quiet_phonetic_reader:
+  dictionary: quiet_pinyin.phonetic
+  prism: quiet_phonetic
+  user_dict: quiet_pinyin
+  enable_user_dict: true
+  initial_quality: 1.0
+  enable_completion: false
+  enable_word_completion: false
+  enable_correction: false
+  contextual_suggestions: false
+  max_sentences: 1
+  spelling_hints: 64
+  always_show_comments: true
+
+# Unmodified offline RIME-LMDG LTS model. Source and digest: sentence-model.lock.json.
+grammar:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6
+  collocation_min_length: 2
+  collocation_penalty: -14
+  non_collocation_penalty: -6
+  weak_collocation_penalty: -100
+  rear_penalty: -18
+
+# #43 u 模式: queried only by lua/quiet_u_lookup.lua (no learning, no sentences).
+quiet_radical:
+  dictionary: quiet_radical
+  enable_user_dict: false
+  enable_sentence: false
+  enable_completion: true
+  enable_encoder: false
+  initial_quality: 0
+quiet_stroke:
+  dictionary: quiet_stroke
+  enable_user_dict: false
+  enable_sentence: false
+  enable_completion: true
+  enable_encoder: false
+  initial_quality: 0

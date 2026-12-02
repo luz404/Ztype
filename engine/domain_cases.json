@@ -1,0 +1,271 @@
+{
+  "description": "#40 professional-domain acceptance cases, cold profile. max_rank is required; rank_before_40 records the rank in the first 100 candidates before #40 (null = absent; 纠偏排序 = old fixed slot 2-5 build). The 5 cases per 计算机/AI/新能源汽车/品牌商标 group were all off the first page before #40.",
+  "cases": [
+    {
+      "group": "医药",
+      "input": "tierbotai",
+      "expected": "替尔泊肽",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "tierpotai",
+      "expected": "替尔泊肽",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "mufengda",
+      "expected": "穆峰达",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "mashidutai",
+      "expected": "玛仕度肽",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "xinermei",
+      "expected": "信尔美",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "kabofenjing",
+      "expected": "卡泊芬净",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "kapofenjing",
+      "expected": "卡泊芬净",
+      "max_rank": 1,
+      "rank_before_40": 1
+    },
+    {
+      "group": "医药",
+      "input": "nuohetai",
+      "expected": "诺和泰",
+      "max_rank": 1,
+      "rank_before_40": 1
+    },
+    {
+      "group": "医药",
+      "input": "nuoheying",
+      "expected": "诺和盈",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "duyida",
+      "expected": "度易达",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "dupuliyoudankang",
+      "expected": "度普利尤单抗",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "deguyidaosu",
+      "expected": "德谷胰岛素",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "poshakangzuo",
+      "expected": "泊沙康唑",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "boshakangzuo",
+      "expected": "泊沙康唑",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "医药",
+      "input": "bingque",
+      "expected": "丙炔",
+      "max_rank": 1,
+      "rank_before_40": 1
+    },
+    {
+      "group": "计算机",
+      "input": "xiuersuanfa",
+      "expected": "秀尔算法",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "计算机",
+      "input": "shenweichuliqi",
+      "expected": "申威处理器",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "计算机",
+      "input": "shengteng",
+      "expected": "昇腾",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "计算机",
+      "input": "biren",
+      "expected": "壁仞",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "计算机",
+      "input": "muxi",
+      "expected": "沐曦",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "AI",
+      "input": "lingyiwanwu",
+      "expected": "零一万物",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "AI",
+      "input": "jieyuexingchen",
+      "expected": "阶跃星辰",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "AI",
+      "input": "zhipuqingyan",
+      "expected": "智谱清言",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "AI",
+      "input": "longxiazhinengti",
+      "expected": "龙虾智能体",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "AI",
+      "input": "panggudamoxing",
+      "expected": "盘古大模型",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "新能源汽车",
+      "input": "lvkongqidianchi",
+      "expected": "铝空气电池",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "新能源汽车",
+      "input": "quanfanyanghuahuanyuanyeliudianchi",
+      "expected": "全钒氧化还原液流电池",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "新能源汽车",
+      "input": "fangchengbao",
+      "expected": "方程豹",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "新能源汽车",
+      "input": "tengshi",
+      "expected": "腾势",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "新能源汽车",
+      "input": "lingpao",
+      "expected": "零跑",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "品牌商标",
+      "input": "tasiting",
+      "expected": "塔斯汀",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "品牌商标",
+      "input": "kudi",
+      "expected": "库迪",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "品牌商标",
+      "input": "mingxuan",
+      "expected": "铭瑄",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "品牌商标",
+      "input": "zhuimi",
+      "expected": "追觅",
+      "max_rank": 1,
+      "rank_before_40": null
+    },
+    {
+      "group": "品牌商标",
+      "input": "xibei",
+      "expected": "西贝",
+      "max_rank": 9,
+      "rank_before_40": null
+    },
+    {
+      "group": "纠偏排序",
+      "input": "zhengji",
+      "expected": "政绩",
+      "max_rank": 3,
+      "rank_before_40": 7
+    },
+    {
+      "group": "纠偏排序",
+      "input": "shiyan",
+      "expected": "试验",
+      "max_rank": 3,
+      "rank_before_40": 6
+    },
+    {
+      "group": "纠偏排序",
+      "input": "zhenji",
+      "expected": "政绩",
+      "max_rank": 9,
+      "rank_before_40": 4
+    }
+  ]
+}

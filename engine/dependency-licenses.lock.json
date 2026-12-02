@@ -1,0 +1,101 @@
+[
+  {
+    "repo": "google/glog",
+    "commit": "7b134a5c82c0c0b5698bb6bf7a835b230c5638e4",
+    "path": "licenses/glog-LICENSE",
+    "url": "https://raw.githubusercontent.com/google/glog/7b134a5c82c0c0b5698bb6bf7a835b230c5638e4/COPYING",
+    "sha256": "136d48dea7a681413691f3db3098f6cf5ffaa3119d96d97bb83b8cff3ce38c4a"
+  },
+  {
+    "repo": "google/leveldb",
+    "commit": "99b3c03b3284f5886f9ef9a4ef703d57373e61be",
+    "path": "licenses/leveldb-LICENSE",
+    "url": "https://raw.githubusercontent.com/google/leveldb/99b3c03b3284f5886f9ef9a4ef703d57373e61be/LICENSE",
+    "sha256": "ccc19f1da0798ed666609b65a5b44dd8b3abe6fc08b9c0592eb76e82e174db19"
+  },
+  {
+    "repo": "s-yata/marisa-trie",
+    "commit": "3e87d53b78e15f2f43783d5e376561a8c9722051",
+    "path": "licenses/marisa-trie-LICENSE",
+    "url": "https://raw.githubusercontent.com/s-yata/marisa-trie/3e87d53b78e15f2f43783d5e376561a8c9722051/COPYING.md",
+    "sha256": "edf58dab34c3dc239ba4ba2d5d3d844d8c5b442aa4dd1149fac81b2d8c6cb8d1"
+  },
+  {
+    "repo": "BYVoid/OpenCC",
+    "commit": "556ed22496d650bd0b13b6c163be9814637970ae",
+    "path": "licenses/opencc-LICENSE",
+    "url": "https://raw.githubusercontent.com/BYVoid/OpenCC/556ed22496d650bd0b13b6c163be9814637970ae/LICENSE",
+    "sha256": "b534e465949558eec2597b04f5092b5e161236a68dfbfd04d547592ac3964308"
+  },
+  {
+    "repo": "BYVoid/OpenCC",
+    "commit": "556ed22496d650bd0b13b6c163be9814637970ae",
+    "path": "licenses/opencc-deps-google-benchmark-LICENSE",
+    "url": "https://raw.githubusercontent.com/BYVoid/OpenCC/556ed22496d650bd0b13b6c163be9814637970ae/deps/google-benchmark/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "repo": "BYVoid/OpenCC",
+    "commit": "556ed22496d650bd0b13b6c163be9814637970ae",
+    "path": "licenses/opencc-deps-googletest-1.15.0-LICENSE",
+    "url": "https://raw.githubusercontent.com/BYVoid/OpenCC/556ed22496d650bd0b13b6c163be9814637970ae/deps/googletest-1.15.0/LICENSE",
+    "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138"
+  },
+  {
+    "repo": "BYVoid/OpenCC",
+    "commit": "556ed22496d650bd0b13b6c163be9814637970ae",
+    "path": "licenses/opencc-deps-marisa-0.2.6-COPYING.md",
+    "url": "https://raw.githubusercontent.com/BYVoid/OpenCC/556ed22496d650bd0b13b6c163be9814637970ae/deps/marisa-0.2.6/COPYING.md",
+    "sha256": "c0e214362b4dcf118371b02c87321f64a4d8317112d732b6d768167a635f383a"
+  },
+  {
+    "repo": "BYVoid/OpenCC",
+    "commit": "556ed22496d650bd0b13b6c163be9814637970ae",
+    "path": "licenses/opencc-deps-pybind11-2.13.1-LICENSE",
+    "url": "https://raw.githubusercontent.com/BYVoid/OpenCC/556ed22496d650bd0b13b6c163be9814637970ae/deps/pybind11-2.13.1/LICENSE",
+    "sha256": "83965b843b98f670d3a85bd041ed4b372c8ec50d7b4a5995a83ac697ba675dcb"
+  },
+  {
+    "repo": "jbeder/yaml-cpp",
+    "commit": "2f86d13775d119edbb69af52e5f566fd65c6953b",
+    "path": "licenses/yaml-cpp-LICENSE",
+    "url": "https://raw.githubusercontent.com/jbeder/yaml-cpp/2f86d13775d119edbb69af52e5f566fd65c6953b/LICENSE",
+    "sha256": "aa6fcc27be034e41e21dd832f9175bfe694a48491d9e14ff0fa278e19ad14f1b"
+  },
+  {
+    "repo": "boostorg/boost",
+    "ref": "boost-1.88.0",
+    "path": "licenses/boost-LICENSE_1_0.txt",
+    "url": "https://raw.githubusercontent.com/boostorg/boost/boost-1.88.0/LICENSE_1_0.txt",
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+    "note": "BSL-1.0 notice; exact Boost header version of official binary is not recorded in release version-info.txt"
+  },
+  {
+    "repo": "lotem/librime-octagram",
+    "commit": "dfcc151",
+    "path": "licenses/librime-octagram-LICENSE",
+    "url": "https://raw.githubusercontent.com/lotem/librime-octagram/dfcc151/LICENSE",
+    "sha256": "f67d27a6d2d586fcfed4b4c886a83747095396a39b6641e18e855086be2ec400"
+  },
+  {
+    "repo": "amzxyz/RIME-LMDG",
+    "commit": "5da3670129a82aeb0b20c3081d48c4f05ebd794b",
+    "path": "licenses/RIME-LMDG-LICENSE",
+    "url": "https://raw.githubusercontent.com/amzxyz/RIME-LMDG/5da3670129a82aeb0b20c3081d48c4f05ebd794b/LICENSE",
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+  },
+  {
+    "repo": "thunlp/THUOCL",
+    "commit": "a30ce79d895d01ab5132a5c74c29703ff7efb4cc",
+    "path": "licenses/THUOCL-LICENSE",
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/LICENSE",
+    "sha256": "db4b8cca414db4cf487b933d07a0514f77caf44f9f3d392f2bc9d7ba0d511c58"
+  },
+  {
+    "repo": "creativecommons.org (licence of the zhwiki-derived quiet_domain / quiet_taxonomy dictionaries, #40)",
+    "commit": "by-sa/4.0 legalcode",
+    "path": "licenses/CC-BY-SA-4.0.txt",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+    "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+  }
+]

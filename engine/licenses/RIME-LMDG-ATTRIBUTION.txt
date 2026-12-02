@@ -1,0 +1,9 @@
+RIME-LMDG language model by amzxyz and contributors.
+Project: https://github.com/amzxyz/RIME-LMDG
+Release: https://github.com/amzxyz/RIME-LMDG/releases/tag/LTS
+Asset: wanxiang-lts-zh-hans.gram (unmodified)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Full license: RIME-LMDG-LICENSE, included beside this notice.
+Pinned model digest and source metadata: sentence-model.lock.json.
+No WeType model or dictionary data is included.

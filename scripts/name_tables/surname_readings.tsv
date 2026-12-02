@@ -1,0 +1,67 @@
+# #38 姓氏读音人工校对表（QuietType 自己整理，MIT）。
+# 格式：姓<TAB>姓氏读音（空格分音节，多个读音用逗号，第一个为主读音）<TAB>说明
+# 用途：scripts/prepare_name_tables.py 生成 quiet_names_surnames.lua 时，
+#   1) 本表里的姓一律用这里的读音（不看字表）；
+#   2) 选中的常见姓如果在 8105 字表里有多个读音、又不在本表里，脚本报错，要求先在这里校对。
+# 读音按《现代汉语词典》和公安部姓名用字习惯逐个核对；不复制任何第三方注音表。
+单	shan	姓读 shàn，字表 dan 为主
+曾	zeng	姓读 zēng，字表 ceng 为主
+解	xie	姓读 xiè，字表 jie 为主
+仇	qiu	姓读 qiú，字表 chou 为主
+区	ou	姓读 ōu，字表 qu 为主
+朴	piao	姓读 piáo，字表 pu 为主
+查	zha	姓读 zhā，字表 cha 为主
+翟	zhai,di	姓多读 zhái，也有读 dí
+盖	ge,gai	姓读 gě，民间也读 gài
+缪	miao	姓读 miào，字表 mou/miu 为主
+覃	qin,tan	姓读 qín，也有读 tán
+乐	yue,le	姓读 yuè，也读 lè
+召	shao	姓读 shào
+种	chong	姓读 chóng
+员	yun	姓读 yùn
+秘	bi	姓读 bì
+黑	he	姓读 hè
+句	gou	姓读 gōu
+隗	wei	姓读 wěi
+繁	po	姓读 pó
+郇	xun	姓读 xún
+莘	shen	姓读 shēn
+宓	mi,fu	姓读 mì，也读 fú
+柏	bai,bo	姓读 bǎi，也读 bó
+薄	bo	姓读 bó
+沈	shen	不读 chen
+叶	ye	不读 xie
+冯	feng	不读 ping
+丁	ding	不读 zheng
+陆	lu	不读 liu
+贾	jia	姓读 jiǎ，不读 gu
+石	shi	姓读 shí，不读 dan
+万	wan	万俟另列
+陶	tao	不读 yao
+汤	tang	不读 shang
+俞	yu	不读 shu
+齐	qi	不读 ji
+殷	yin	不读 yan
+盛	sheng	姓读 shèng，不读 cheng
+谷	gu	不读 yu
+艾	ai	不读 yi
+景	jing	不读 ying
+车	che	姓读 chē，不读 ju
+牟	mou,mu	姓读 móu，也读 mù
+卜	bu	姓读 bǔ，不读 bo
+褚	chu	姓读 chǔ，不读 zhu
+南	nan	不读 na
+和	he	姓读 hé
+强	qiang	不读 jiang
+宿	su	姓读 sù，不读 xiu
+谌	chen,shen	姓读 chén，也读 shèn
+都	du	姓读 dū，不读 dou
+於	yu	姓读 yū，不读 wu
+广	guang	不读 an
+红	hong	不读 gong
+尉	wei	姓读 wèi；尉迟另列
+伯	bo	不读 bai
+阿	-	排除：语料里多是「阿×」小名，不当姓
+尉迟	yu chi	复姓，尉读 yù
+万俟	mo qi	复姓
+长孙	zhang sun	复姓

@@ -1,0 +1,39 @@
+Ztype professional-domain dictionaries (#40) - attribution and licence
+
+Files: share/quiet_domain.dict.yaml (always on) and share/quiet_taxonomy.dict.yaml
+(生物分类名, off by default), plus their compiled tables in share/build/.
+
+1. Chinese Wikipedia article titles - CC BY-SA 4.0
+   Both dictionaries contain a subset of Chinese Wikipedia (zh.wikipedia.org)
+   article titles, written by Wikipedia contributors, taken from the monthly
+   title list published by felixonmars/fcitx5-pinyin-zhwiki
+   (https://github.com/felixonmars/fcitx5-pinyin-zhwiki, release 0.3.1,
+   zhwiki-20261018; converter licensed under the Unlicense). Upstream states
+   that the generated dictionary follows Wikimedia's licence, i.e. Creative
+   Commons Attribution-ShareAlike 4.0 International
+   (https://creativecommons.org/licenses/by-sa/4.0/, full text in
+   CC-BY-SA-4.0.txt next to this file; see also
+   https://dumps.wikimedia.org/legal.html).
+
+   Changes made by Ztype: only titles matching domain rules (medicine,
+   biology, computing, AI, new-energy vehicles, taxon names) and absent from
+   the rime-ice dictionaries were kept; every title was re-annotated with
+   Ztype's own pinyin (the upstream readings are not used); low weights were
+   added. The two generated dictionary files are therefore distributed under
+   CC BY-SA 4.0 as well. This licence applies to those data files only, not
+   to the Ztype application code. Generator: scripts/prepare_domain_lexicon.py;
+   pinned inputs: engine/domain-lexicon.lock.json.
+
+2. 国家基本医疗保险、生育保险和工伤保险药品目录（2025年版）
+   Drug names extracted from the official catalogue (医保发〔2025〕33号,
+   https://www.nhsa.gov.cn/art/2025/12/7/art_104_18970.html). Official
+   documents are not protected by copyright (Copyright Law of the PRC, art. 5).
+
+3. THUOCL (Tsinghua Open Chinese Lexicon), medical list - MIT
+   https://github.com/thunlp/THUOCL, commit a30ce79; Copyright (c) 2018 THUNLP.
+   Licence text: THUOCL-LICENSE.
+
+4. Ztype hand tables (engine/domain-lexicon/drug-brands.tsv, brands.tsv,
+   readings.tsv): drug trade names and brand names with a source URL per row,
+   and the pinyin proofreading table. Names are facts; the tables are part of
+   Ztype (MIT) and are included in the CC BY-SA 4.0 dictionary files.

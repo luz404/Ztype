@@ -1,0 +1,14 @@
+# Small original vocabulary supplement, MIT. Not extracted from WeType.
+---
+name: quiet_terms
+version: "0.4.0"
+sort: by_weight
+...
+复盘	fu pan	100000
+项目复盘	xiang mu fu pan	10000
+会议复盘	hui yi fu pan	10000
+# Explicit product preference from reported weibo case. This is not a claim
+# about general language frequency. Local learning can still change ordering.
+微博	wei bo	100000
+# User-reported case 2026-12-01 (woyanwanle 我验完了): rime-ice has 演完 but not 验完. Weight above 演完 (5385), as WeType ranks 验完 > 演完.
+验完	yan wan	8000

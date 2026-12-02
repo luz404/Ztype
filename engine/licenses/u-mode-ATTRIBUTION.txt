@@ -1,0 +1,39 @@
+Ztype u mode (#43): component-pinyin and stroke lookup, reading comments.
+
+1. share/quiet_radical.dict.yaml (u + component pinyin, e.g. 垚 utututu, 尻 ushijiu)
+   Derived from radical_pinyin.dict.yaml of rime-radical-pinyin by mirtlecn.
+   Upstream: https://github.com/mirtlecn/rime-radical-pinyin
+   Pinned commit: 87e73d7182916f3db9dbc0b6a4d18a78a775b298 (version 2026.06.18)
+   License: GNU General Public License version 3 (rime-radical-pinyin-LICENSE).
+   Upstream credits: kfcd/chaizi (CC BY 3.0), CHISE IDS (GPLv2 or later),
+   yi-bai/ids (MIT), henrysting/chaizi.
+   Changes: only CJK Unified Ideographs and Extension A are kept; the ' between
+   component readings is removed; weights are replaced (see below).
+
+2. share/quiet_stroke.dict.yaml (u + strokes h s p n z, e.g. 木 uhspn)
+   Derived from stroke.dict.yaml of rime/rime-stroke.
+   Upstream: https://github.com/rime/rime-stroke
+   Pinned commit: 1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48
+   License: GNU Lesser General Public License version 3 (rime-stroke-LICENSE,
+   which supplements the GPL-3.0 text in rime-ice-LICENSE / rime-radical-pinyin-LICENSE).
+   Authors and licensing statement: rime-stroke-AUTHORS (CNS11643 data
+   redistributed under LGPL; extension data by 宋天).
+   Changes: only CJK Unified Ideographs and Extension A are kept; weights added.
+
+3. share/lua/quiet_char_pinyin.lua (the reading shown after each u-mode candidate)
+   Derived from pinyin.txt of mozillazg/pinyin-data (first reading per character).
+   Upstream: https://github.com/mozillazg/pinyin-data
+   Pinned commit: fe29ad32bdf352b31a02b9936e537f575432e9a6
+   License: MIT (pinyin-data-LICENSE). Its data comes from the Unicode Unihan
+   database (Unicode License v3); zdic.txt is not used.
+
+Weights in both tables: the already bundled AOSP character frequencies
+(lua/quiet_character_frequencies.lua, see quiet-character-frequencies-ATTRIBUTION.txt)
+plus rime-radical-pinyin's own per-character weight as a tie-breaker.
+
+All inputs are pinned by URL and SHA-256 in engine/u-mode.lock.json. Reproduce with:
+  python3 scripts/generate_u_mode_resources.py --fetch
+  python3 scripts/generate_u_mode_resources.py
+The derived tables keep their upstream licenses; do not relabel them as MIT.
+Ztype's own u-mode code (lua/quiet_u_lookup.lua, the two build-only schemas)
+is MIT.

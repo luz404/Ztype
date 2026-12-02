@@ -1,0 +1,53 @@
+{
+  "description": "#42 Emoji 候选的数据来源。两份源文件只在开发时按 SHA-256 下载到缓存（engine/fetch.py 同一套下载/校验，按顺序试 sources），不进仓库、不随包；随包只有 scripts/generate_emoji_resources.py 生成的 share/lua/quiet_emoji_data.lua（outputs）。微信表情代码是本仓库自建的文字表 scripts/emoji_tables/wechat_emoji.tsv。",
+  "files": [
+    {
+      "id": "rime-ice-emoji",
+      "path": "rime-ice/opencc/emoji.txt",
+      "repo": "iDvel/rime-ice",
+      "commit": "99662ba01e3affa6a0f009174ca530b887bac3b6",
+      "license": "GPL-3.0 (engine/licenses/rime-ice-LICENSE, same commit as the bundled rime-ice dictionaries in downloads.lock.json)",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/opencc/emoji.txt"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.jsdelivr.net/gh/iDvel/rime-ice@99662ba01e3affa6a0f009174ca530b887bac3b6/opencc/emoji.txt"
+        },
+        {
+          "type": "url",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/iDvel/rime-ice/99662ba01e3affa6a0f009174ca530b887bac3b6/opencc/emoji.txt"
+        }
+      ],
+      "sources_note": "Mirrors are tried only after GitHub; every source must match the pinned SHA-256 and size.",
+      "sha256": "09e29b83ad367ea273e9ab438e572a7621649d93b36924ead28852762d2898b1",
+      "bytes": 132908
+    },
+    {
+      "id": "unicode-emoji-test",
+      "path": "unicode/17.0.0/emoji-test.txt",
+      "license": "Unicode License v3 (engine/licenses/Unicode-3.0-LICENSE.txt); only the per-emoji version numbers (E14.0 …) and fully-qualified sequences are used",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.unicode.org/Public/17.0.0/emoji/emoji-test.txt"
+        }
+      ],
+      "sha256": "1d8a944f88d7952f7ef7c5167fef3c67995bcae24543949710231b03a201acda",
+      "bytes": 669326
+    }
+  ],
+  "wechat_table": {
+    "path": "../scripts/emoji_tables/wechat_emoji.tsv",
+    "note": "原创整理的文字代码表（MIT），只有 [微笑] 这样的文字代码，不含任何表情图片。"
+  },
+  "outputs": [
+    {
+      "path": "share/lua/quiet_emoji_data.lua",
+      "sha256": "afcef10d36a1fb8fa0cf0c31b3bdf000b03004733f039bf21fb6d24014cc96a7",
+      "bytes": 142920
+    }
+  ]
+}

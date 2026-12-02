@@ -1,0 +1,45 @@
+{
+  "plugin": "librime-lua",
+  "source_commit_from_official_release": "ec52e48",
+  "release": "librime1.17.0 rime-33e7814-macOS-universal.tar.bz2",
+  "release_sha256": "11d8dc663c6ec06d5ccb6111ba664a9e7b631b703ac6acd07cffbac664021850",
+  "plugin_license_url": "https://raw.githubusercontent.com/hchunhui/librime-lua/ec52e48/LICENSE",
+  "embedded_lua_version": "5.4.8",
+  "lua_license_url": "https://www.lua.org/license.html",
+  "other_modules_enabled": true,
+  "runtime_modules": [
+    "default",
+    "lua",
+    "octagram"
+  ],
+  "network_access_from_filters": false,
+  "files": [
+    {
+      "path": "lib/librime-lua.dylib",
+      "bytes": 4320176,
+      "sha256": "9e5086f73b90481530bb2aa08a615044c90242eee4b98eef12fcdd1a1c391e68"
+    },
+    {
+      "path": "licenses/librime-lua-LICENSE",
+      "bytes": 1520,
+      "sha256": "c6bd4f58b13ae9d45c5e53adddeea5049114a25862797c6c6f64920431eea249"
+    },
+    {
+      "path": "licenses/Lua-LICENSE",
+      "bytes": 1222,
+      "sha256": "6d66860baa0d11ce7751d2738b420f5cf650a0ea479034509e8ba3566ff4623d"
+    },
+    {
+      "path": "share/lua/quiet_character_frequencies.lua",
+      "bytes": 287650,
+      "sha256": "c19cecac9a13e55a9bd67c5e68b964ba588597e64a064a9b185eb72d6bdd3e53"
+    },
+    {
+      "path": "share/lua/quiet_rank.lua",
+      "bytes": 4778,
+      "sha256": "04817b34eddd6186a5354c8d222df2ae172bd165ce50a69eae2d9f69a1a28711",
+      "quiettype_change": "0.8 explicit custom phrases remain before learned/general character ranking; native Candidate identity retained. #48 recent-choice records are parsed by quiet_recent_choices.lua (optional pick count). #66 a recent choice is keyed by letters + syllable lengths and only matches a candidate with the same segmentation; the commit notifier hands the host the selected segmentation (quiet_commit_pattern)."
+    }
+  ],
+  "other_module_manifest": "sentence-model.lock.json"
+}

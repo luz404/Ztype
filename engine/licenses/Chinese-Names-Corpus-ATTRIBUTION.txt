@@ -1,0 +1,17 @@
+QuietType (Ztype) person-name candidates (#38) use statistics derived from
+Chinese-Names-Corpus (中文人名语料库) by wainshine / 萌名 NameMoe.
+Upstream: https://github.com/wainshine/Chinese-Names-Corpus
+Pinned commit: 47d4af8d816f6212787ddfc49173cac3b994b58d
+File: Chinese_Names_Corpus/Chinese_Names_Corpus（120W）.txt
+SHA-256: a3893f8c1d3e9bfaa81ed81ec708f4550523e7697338a610745d90bece1f2de5
+License: Apache License 2.0 (Chinese-Names-Corpus-LICENSE).
+
+Modifications: the corpus itself is NOT redistributed. scripts/prepare_name_tables.py
+counts surnames and two-character given names, keeps the common surnames and the
+given names seen at least 3 times, adds pinyin (hand-checked surname readings in
+scripts/name_tables/surname_readings.tsv; given-name readings from the Rime Ice
+8105 table) and writes only these frequency tables:
+  share/lua/quiet_names_surnames.lua
+  share/lua/quiet_names_given.lua
+No full names are included. Source digest, output digests and the license digest
+are recorded in engine/names.lock.json.
