@@ -90,6 +90,7 @@ xcrun clang -fobjc-arc -fmodules -fmodules-cache-path="$CLANG_MODULE_CACHE_PATH"
 bash "$project_dir/tests/run_local_tools.sh"
 bash "$project_dir/tests/run_fetch_sources.sh"
 bash "$project_dir/tests/run_version_info.sh"
+bash "$project_dir/tests/run_upgrade_script.sh"
 # #80 设置窗口分页：每个偏好键都在窗口里且能读写、每页放得下不用滚动、切换 / 记住分类、#70 挂载点、打开和切换耗时。
 bash "$project_dir/tests/run_settings_window.sh"
 # #35 引擎准备期间的按键缓冲；键盘边界（含准备中的 Shift、大写锁定、鼠标）。

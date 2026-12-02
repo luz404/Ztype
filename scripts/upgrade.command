@@ -50,7 +50,9 @@ assert_stopped() {
     : > "$process_error_file"
     # pgrep can return 1 both for no matches and when process-table access fails.
     # First require a successful query that contains this upgrade shell itself.
-    if output="$(/usr/bin/pgrep -P "$PPID" 2> "$process_error_file")"; then
+    # -a: macOS pgrep leaves out its own ancestors by default, and this shell is one,
+    # so without -a the check can never pass (seen on macOS 27.2.1).
+    if output="$(/usr/bin/pgrep -a -P "$PPID" 2> "$process_error_file")"; then
         status=0
     else
         status=$?
@@ -150,7 +152,8 @@ printf '%s\n' '请先切换到 ABC 等其他输入法，并确认 Ztype／QuietT
 [[ -t 0 ]] || die '请在终端中交互运行此脚本，先确认已切换输入法。'
 confirmation=''
 read -r -p '确认已切换并退出 Ztype／QuietType 后，输入 UPGRADE 继续：' confirmation || die '未收到确认。'
-[[ "$confirmation" == 'UPGRADE' ]] || die '已取消。'
+confirmation="$(printf '%s' "$confirmation" | /usr/bin/tr '[:lower:]' '[:upper:]' | /usr/bin/tr -d '[:space:]')"
+[[ "$confirmation" == 'UPGRADE' ]] || die '已取消（要输入 UPGRADE，大小写都行）。'
 
 process_error_file="$(/usr/bin/mktemp /tmp/quiettype-upgrade-process.XXXXXX)" || die '无法创建进程检查临时文件。'
 assert_stopped

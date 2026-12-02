@@ -95,7 +95,12 @@ bash scripts/test_keyboard.sh      # 键盘边界
 
 专项测试在 `tests/run_*.sh`。测试只用临时目录和造出来的数据，不读真实用户词库。
 
-自己编译的 `build/Ztype.app` 是 ad-hoc 签名，只适合在本机试用：`bash scripts/install.command` 会把它装到 `~/Library/Input Methods/`，然后在「系统设置 → 键盘 → 文字输入 → 编辑 → ＋」里添加「Ztype」。内部可执行文件、输入源标识和数据目录仍沿用旧名 QuietType，以兼容老版本的学习数据。
+自己编译的 `build/Ztype.app` 是 ad-hoc 签名，只适合在本机试用，装到 `~/Library/Input Methods/`：
+
+- **第一次装**：`bash scripts/install.command`，然后在「系统设置 → 键盘 → 文字输入 → 编辑 → ＋」里添加「Ztype」。
+- **已经装过 Ztype（含下载的安装包装的）**：`install.command` 不会覆盖，改用 `bash scripts/upgrade.command`。它只换应用、不动词库和学习数据，旧版会备份到 `~/Library/Application Support/QuietType/App Backups/`。升级前先把输入法切到 ABC 等别的输入法，再在「活动监视器」里退出 `QuietType` 进程（只要 Ztype 还是当前输入法，系统会马上把它重新拉起来，脚本就会拒绝升级），然后按提示输入 `UPGRADE`。
+
+内部可执行文件、输入源标识和数据目录仍沿用旧名 QuietType，以兼容老版本的学习数据。
 
 问题和建议请提 [Issue](https://github.com/luz404/Ztype/issues)；想贡献代码先看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
