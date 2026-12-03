@@ -102,7 +102,13 @@ python3 tools/segmentation-eval/prefix_eval.py run
 
 没设这个变量也没给 `--testset` 时，工具会报错提示要设它。
 
-## 编译和安装
+## 下载安装
+
+不想自己编译的话，到 [Releases](https://github.com/luz404/Ztype/releases/latest) 下载 `Ztype-<版本>-macos-arm64.dmg`。安装包经过 Apple 公证，打开后双击「安装 Ztype」，按提示操作即可。装过旧版也用它升级，词库和学习数据会保留。
+
+装好后到「系统设置 → 键盘 → 文字输入 → 编辑 → ＋」，在「简体中文」里添加「Ztype」。安装包从 `.sha256.txt` 可以核对 SHA-256。
+
+## 自己编译
 
 需要 Apple Silicon Mac、macOS 13 及以上、Xcode Command Line Tools（`xcode-select --install`）和系统自带的 `python3`。
 
